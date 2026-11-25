@@ -504,6 +504,18 @@
             "releaseStatus": "released"
         },
         {
+            "name": "equinix.fabric.metro.lg_{metroCode}.jitter_avg",
+            "description": "Lagos to ${metro} intermetro average jitter in microseconds",
+            "sloCategoryCode": "BROWN_METRIC_SLO",
+            "releaseStatus": "preview"
+        },
+        {
+            "name": "equinix.fabric.metro.lg_{metroCode}.latency",
+            "description": "Lagos to ${metro} intermetro latency, average in milliseconds",
+            "sloCategoryCode": "BROWN_METRIC_SLO",
+            "releaseStatus": "released"
+        },
+        {
             "name": "equinix.fabric.metro.lm_{metroCode}.jitter_avg",
             "description": "Lima to ${metro} intermetro average jitter in microseconds",
             "sloCategoryCode": "BROWN_METRIC_SLO",
