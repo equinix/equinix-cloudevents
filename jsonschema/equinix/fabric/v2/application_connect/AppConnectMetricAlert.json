@@ -188,6 +188,12 @@
       "releaseStatus": "preview"
     },
     {
+      "name": "equinix.fabric.app_link.egress_connections_retried.count",
+      "description": "Application Link egress retried connections count is ${operator} ${operand}",
+      "sloCategoryCode": "BLUE_ALERT_SLO",
+      "releaseStatus": "preview"
+    },
+    {
       "name": "equinix.fabric.app_link.egress_requests_queued.count",
       "description": "Application Link egress queued requests count is ${operator} ${operand}",
       "sloCategoryCode": "BLUE_ALERT_SLO",
@@ -202,12 +208,6 @@
     {
       "name": "equinix.fabric.app_link.egress_requests_redispatched.count",
       "description": "Application Link egress redispatched requests count is ${operator} ${operand}",
-      "sloCategoryCode": "BLUE_ALERT_SLO",
-      "releaseStatus": "preview"
-    },
-    {
-      "name": "equinix.fabric.app_link.egress_connections_retried.count",
-      "description": "Application Link egress retried connections count is ${operator} ${operand}",
       "sloCategoryCode": "BLUE_ALERT_SLO",
       "releaseStatus": "preview"
     },
