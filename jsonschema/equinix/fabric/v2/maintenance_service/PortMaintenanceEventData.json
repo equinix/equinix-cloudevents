@@ -1,6 +1,6 @@
 {
   "$id": "https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/maintenance_service/PortMaintenanceEventData.json",
-  "name": "PortMaintenanceEvent",
+  "name": "PortMaintenanceEventData",
   "examples": [
     {
       "specversion": "1.0",
@@ -41,9 +41,9 @@
       }
     }
   ],
-  "package": "equinix.maintenance_service.v2",
-  "datatype": "equinix.maintenance_service.v2.PortMaintenanceEvent",
-  "domain": "Equinix Maintenance Service PortMaintenanceEvent",
+  "package": "equinix.fabric.v2",
+  "datatype": "equinix.fabric.v2.PortMaintenanceEventData",
+  "domain": "Equinix Fabric Port Maintenance EventData",
   "$schema": "http://json-schema.org/draft-04/schema#",
   "$ref": "#/definitions/Data",
   "definitions": {

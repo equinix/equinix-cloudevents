@@ -1,6 +1,6 @@
 {
-  "$id": "https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/AppConnectMetricAlert.json",
-  "name": "MetricAlert",
+  "$id": "https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/application_connect/AppConnectMetricAlert.json",
+  "name": "AppConnectMetricAlert",
   "examples": [],
   "package": "equinix.fabric.v2",
   "datatype": "equinix.fabric.v2.AppConnectMetricAlert",
