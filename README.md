@@ -208,7 +208,7 @@ The following data payloads are the supported events and formats for Equinix Net
 ---
 ### Equinix Fabric
 <details>
-<summary><b>Schemas</b> (51)</summary>
+<summary><b>Schemas</b> (54)</summary>
 
 <table>
 	<tr>
@@ -337,6 +337,11 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td><code>equinix.fabric.v2.IpBlockEventData</code></td>
 	</tr>
 	<tr>
+		<td>Metric</td>
+		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/AppConnectMetricAlert.json'>JSON</a></td>
+		<td><code>equinix.fabric.v2.AppConnectMetricAlert</code></td>
+	</tr>
+	<tr>
 		<td>Metro</td>
 		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/metro/MetroMetric.json'>JSON</a></td>
 		<td><code>equinix.fabric.v2.MetroMetric</code></td>
@@ -367,9 +372,19 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td><code>equinix.optical_connect.v2.OpticalConnectEventData</code></td>
 	</tr>
 	<tr>
+		<td>Phyiscal Port</td>
+		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/port/PhysicalPortMetric.json'>JSON</a></td>
+		<td><code>equinix.fabric.v2.PhysicalPortMetric</code></td>
+	</tr>
+	<tr>
 		<td>Physical Port</td>
 		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/port/PhysicalPortEventData.json'>JSON</a></td>
 		<td><code>equinix.fabric.v2.PhysicalPortEventData</code></td>
+	</tr>
+	<tr>
+		<td>Physical Port</td>
+		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/port/PhysicalPortMetricAlert.json'>JSON</a></td>
+		<td><code>equinix.fabric.v2.PhysicalPortMetricAlert</code></td>
 	</tr>
 	<tr>
 		<td>Port</td>
@@ -476,7 +491,7 @@ The following data payloads are the supported events and formats for Equinix Net
 </details>
 
 <details>
-<summary><b>Events</b> (297)</summary>
+<summary><b>Events</b> (298)</summary>
 
 <table>
 	<tr>
@@ -1740,6 +1755,13 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
 	</tr>
 	<tr>
+		<td>Phyiscal Port</td>
+		<td>equinix.fabric.metric</td>
+		<td>Metrics collected</td>
+		<td>released</td>
+		<td>-</td>
+	</tr>
+	<tr>
 		<td>Physical Port</td>
 		<td>equinix.fabric.physical_port.state.deprovisioned</td>
 		<td>Physical port ${port_id} state changed to deprovisioned</td>
@@ -2570,7 +2592,7 @@ The following data payloads are the supported events and formats for Equinix Net
 </details>
 
 <details>
-<summary><b>Alerts</b> (231)</summary>
+<summary><b>Alerts</b> (403)</summary>
 
 <table>
 	<tr>
@@ -2754,6 +2776,1175 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td>Connection Z side outbound dropped packets count is ${operator} ${operand}</td>
 		<td>released</td>
 		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.app_link.egress_bytes_rx.count</td>
+		<td>Application Link egress received bytes count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.app_link.egress_bytes_tx.count</td>
+		<td>Application Link egress transmitted bytes count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.app_link.egress_connections_erred.count</td>
+		<td>Application Link egress erred connections count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.app_link.egress_connections_retried.count</td>
+		<td>Application Link egress retried connections count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.app_link.egress_down.count</td>
+		<td>Application Link egress backend down count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.app_link.egress_down.time</td>
+		<td>Application Link egress backend downtime is ${operator} ${operand} seconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.app_link.egress_requests_queued.count</td>
+		<td>Application Link egress queued requests count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.app_link.egress_requests_queued.time</td>
+		<td>Application Link egress average queued request time is ${operator} ${operand} seconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.app_link.egress_requests_redispatched.count</td>
+		<td>Application Link egress redispatched requests count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.app_link.egress_responses.latency</td>
+		<td>Application Link egress average response latency is ${operator} ${operand} seconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.app_link.egress_responses_erred.count</td>
+		<td>Application Link egress erred responses count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.app_link.ingress_bytes_rx.count</td>
+		<td>Application Link ingress received bytes count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.app_link.ingress_bytes_tx.count</td>
+		<td>Application Link ingress transmitted bytes count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.app_link.ingress_requests_erred.count</td>
+		<td>Application Link ingress erred requests count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.app_link.ingress_sessions.rate</td>
+		<td>Application Link ingress sessions rate is ${operator} ${operand} sessions/sec</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.connection.bandwidth_rx.usage</td>
+		<td>Connection inbound bandwidth usage is ${operator} ${operand} bit/s</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.connection.bandwidth_rx.utilization</td>
+		<td>Connection inbound bandwidth utilization is ${operator} ${operand}%</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.connection.bandwidth_tx.usage</td>
+		<td>Connection outbound bandwidth usage is ${operator} ${operand} bit/s</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.connection.bandwidth_tx.utilization</td>
+		<td>Connection outbound bandwidth utilization is ${operator} ${operand}%</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.connection.installed_routes_ipv4.utilization</td>
+		<td>Utilization of connection active IPv4 routes is ${operator} ${operand}</td>
+		<td>released</td>
+		<td><a href='#brown_event_slo'> <span style='color:brown'>BROWN_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.connection.installed_routes_ipv6.utilization</td>
+		<td>Utilization of connection active IPv6 routes is ${operator} ${operand}</td>
+		<td>released</td>
+		<td><a href='#brown_event_slo'> <span style='color:brown'>BROWN_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.connection.packets_dropped_rx_aside_rateexceeded.count</td>
+		<td>Connection A side inbound dropped packets count is ${operator} ${operand}</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.connection.packets_dropped_rx_zside_rateexceeded.count</td>
+		<td>Connection Z side inbound dropped packets count is ${operator} ${operand}</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.connection.packets_dropped_tx_aside_rateexceeded.count</td>
+		<td>Connection A side outbound dropped packets count is ${operator} ${operand}</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.connection.packets_dropped_tx_zside_rateexceeded.count</td>
+		<td>Connection Z side outbound dropped packets count is ${operator} ${operand}</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.am_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Amsterdam to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.am_{metroCode}.latency</td>
+		<td>Metro latency from Amsterdam to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.at_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Atlanta to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.at_{metroCode}.latency</td>
+		<td>Metro latency from Atlanta to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ba_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Barcelona to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ba_{metroCode}.latency</td>
+		<td>Metro latency from Barcelona to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.bg_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Bogota to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.bg_{metroCode}.latency</td>
+		<td>Metro latency from Bogota to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.bl_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Brussels to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.bl_{metroCode}.latency</td>
+		<td>Metro latency from Brussels to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.bo_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Boston to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.bo_{metroCode}.latency</td>
+		<td>Metro latency from Boston to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.bx_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Bordeaux to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.bx_{metroCode}.latency</td>
+		<td>Metro latency from Bordeaux to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ca_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Canberra to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ca_{metroCode}.latency</td>
+		<td>Metro latency from Canberra to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ch_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Chicago to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ch_{metroCode}.latency</td>
+		<td>Metro latency from Chicago to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.cl_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Calgary to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.cl_{metroCode}.latency</td>
+		<td>Metro latency from Calgary to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.cn_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Chennai to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.cn_{metroCode}.latency</td>
+		<td>Metro latency from Chennai to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.cu_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Culpeper to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.cu_{metroCode}.latency</td>
+		<td>Metro latency from Culpeper to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.da_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Dallas to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.da_{metroCode}.latency</td>
+		<td>Metro latency from Dallas to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.db_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Dublin to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.db_{metroCode}.latency</td>
+		<td>Metro latency from Dublin to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.dc_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Ashburn to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.dc_{metroCode}.latency</td>
+		<td>Metro latency from Ashburn to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.de_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Denver to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.de_{metroCode}.latency</td>
+		<td>Metro latency from Denver to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.dx_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Dubai to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.dx_{metroCode}.latency</td>
+		<td>Metro latency from Dubai to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.fr_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Frankfurt to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.fr_{metroCode}.latency</td>
+		<td>Metro latency from Frankfurt to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.gv_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Geneva to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.gv_{metroCode}.latency</td>
+		<td>Metro latency from Geneva to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.he_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Helsinki to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.he_{metroCode}.latency</td>
+		<td>Metro latency from Helsinki to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.hh_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Hamburg to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.hh_{metroCode}.latency</td>
+		<td>Metro latency from Hamburg to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.hk_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Hong Kong to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.hk_{metroCode}.latency</td>
+		<td>Metro latency from Hong Kong to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ho_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Houston to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ho_{metroCode}.latency</td>
+		<td>Metro latency from Houston to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.il_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Istanbul to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.il_{metroCode}.latency</td>
+		<td>Metro latency from Istanbul to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.jh_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Johor to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.jh_{metroCode}.latency</td>
+		<td>Metro latency from Johor to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.jk_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Jakarta to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.jk_{metroCode}.latency</td>
+		<td>Metro latency from Jakarta to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.jn_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Johannesburg to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.jn_{metroCode}.latency</td>
+		<td>Metro latency from Johannesburg to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ka_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Kamloops to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ka_{metroCode}.latency</td>
+		<td>Metro latency from Kamloops to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.kl_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Kuala Lumpur to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.kl_{metroCode}.latency</td>
+		<td>Metro latency from Kuala Lumpur to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.la_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Los Angeles to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.la_{metroCode}.latency</td>
+		<td>Metro latency from Los Angeles to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ld_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from London to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ld_{metroCode}.latency</td>
+		<td>Metro latency from London to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.lm_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Lima to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.lm_{metroCode}.latency</td>
+		<td>Metro latency from Lima to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ls_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Lisbon to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ls_{metroCode}.latency</td>
+		<td>Metro latency from Lisbon to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ma_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Manchester to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ma_{metroCode}.latency</td>
+		<td>Metro latency from Manchester to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.mb_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Mumbai to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.mb_{metroCode}.latency</td>
+		<td>Metro latency from Mumbai to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.md_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Madrid to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.md_{metroCode}.latency</td>
+		<td>Metro latency from Madrid to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.me_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Melbourne to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.me_{metroCode}.latency</td>
+		<td>Metro latency from Melbourne to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.mi_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Miami to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.mi_{metroCode}.latency</td>
+		<td>Metro latency from Miami to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ml_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Milan to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ml_{metroCode}.latency</td>
+		<td>Metro latency from Milan to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.mn_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Manila to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.mn_{metroCode}.latency</td>
+		<td>Metro latency from Manila to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.mo_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Monterrey to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.mo_{metroCode}.latency</td>
+		<td>Metro latency from Monterrey to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.mt_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Montreal to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.mt_{metroCode}.latency</td>
+		<td>Metro latency from Montreal to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.mu_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Munich to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.mu_{metroCode}.latency</td>
+		<td>Metro latency from Munich to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.mx_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Mexico City to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.mx_{metroCode}.latency</td>
+		<td>Metro latency from Mexico City to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ny_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from New York to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ny_{metroCode}.latency</td>
+		<td>Metro latency from New York to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.os_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Osaka to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.os_{metroCode}.latency</td>
+		<td>Metro latency from Osaka to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ot_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Ottawa to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ot_{metroCode}.latency</td>
+		<td>Metro latency from Ottawa to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.pa_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Paris to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.pa_{metroCode}.latency</td>
+		<td>Metro latency from Paris to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.pe_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Perth to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.pe_{metroCode}.latency</td>
+		<td>Metro latency from Perth to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ph_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Philadelphia to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ph_{metroCode}.latency</td>
+		<td>Metro latency from Philadelphia to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.rj_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Rio de Janeiro to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.rj_{metroCode}.latency</td>
+		<td>Metro latency from Rio de Janeiro to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.se_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Seattle to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.se_{metroCode}.latency</td>
+		<td>Metro latency from Seattle to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.sg_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Singapore to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.sg_{metroCode}.latency</td>
+		<td>Metro latency from Singapore to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.sk_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Stockholm to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.sk_{metroCode}.latency</td>
+		<td>Metro latency from Stockholm to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.sl_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Seoul to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.sl_{metroCode}.latency</td>
+		<td>Metro latency from Seoul to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.so_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Sofia to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.so_{metroCode}.latency</td>
+		<td>Metro latency from Sofia to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.sp_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Sao Paulo to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.sp_{metroCode}.latency</td>
+		<td>Metro latency from Sao Paulo to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.st_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Santiago to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.st_{metroCode}.latency</td>
+		<td>Metro latency from Santiago to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.sv_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Silicon Valley to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.sv_{metroCode}.latency</td>
+		<td>Metro latency from Silicon Valley to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.sy_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Sydney to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.sy_{metroCode}.latency</td>
+		<td>Metro latency from Sydney to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.tr_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Toronto to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.tr_{metroCode}.latency</td>
+		<td>Metro latency from Toronto to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ty_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Tokyo to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.ty_{metroCode}.latency</td>
+		<td>Metro latency from Tokyo to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.va_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Vancouver to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.va_{metroCode}.latency</td>
+		<td>Metro latency from Vancouver to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.wa_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Warsaw to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.wa_{metroCode}.latency</td>
+		<td>Metro latency from Warsaw to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.wi_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Winnipeg to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.wi_{metroCode}.latency</td>
+		<td>Metro latency from Winnipeg to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.zh_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Zurich to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.metro.zh_{metroCode}.latency</td>
+		<td>Metro latency from Zurich to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.port.bandwidth_rx.usage</td>
+		<td>Port inbound bandwidth usage is ${operator} ${operand} bit/s</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.port.bandwidth_rx.utilization</td>
+		<td>Port inbound bandwidth utilization is ${operator} ${operand}%</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.port.bandwidth_tx.usage</td>
+		<td>Port outbound bandwidth usage is ${operator} ${operand} bit/s</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.port.bandwidth_tx.utilization</td>
+		<td>Port outbound bandwidth utilization is ${operator} ${operand}%</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.port.packets_dropped_rx.count</td>
+		<td>Port inbound dropped packets count is ${operator} ${operand}</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.port.packets_dropped_tx.count</td>
+		<td>Port outbound dropped packets count is ${operator} ${operand}</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.port.packets_erred_rx.count</td>
+		<td>Port inbound erred packets count is ${operator} ${operand}</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.port.packets_erred_tx.count</td>
+		<td>Port outbound erred packets count is ${operator} ${operand}</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.router.installed_routes_ipv4.utilization</td>
+		<td>Utilization of router total IPv4 routes is ${operator} ${operand}</td>
+		<td>released</td>
+		<td><a href='#brown_event_slo'> <span style='color:brown'>BROWN_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metric</td>
+		<td>equinix.fabric.router.installed_routes_ipv6.utilization</td>
+		<td>Utilization of router total IPv6 routes is ${operator} ${operand}</td>
+		<td>released</td>
+		<td><a href='#brown_event_slo'> <span style='color:brown'>BROWN_EVENT_SLO</span></a></td>
 	</tr>
 	<tr>
 		<td>Metro</td>
@@ -3186,6 +4377,20 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td>Metro</td>
 		<td>equinix.fabric.metro.ld_{metroCode}.latency</td>
 		<td>Metro latency from London to ${metro} is ${operator} ${operand} milliseconds</td>
+		<td>released</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metro</td>
+		<td>equinix.fabric.metro.lg_{metroCode}.jitter_avg</td>
+		<td>Average metro jitter from Lagos to ${metro} is ${operator} ${operand} microseconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metro</td>
+		<td>equinix.fabric.metro.lg_{metroCode}.latency</td>
+		<td>Metro latency from Lagos to ${metro} is ${operator} ${operand} milliseconds</td>
 		<td>released</td>
 		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
 	</tr>
@@ -4128,6 +5333,27 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
 	</tr>
 	<tr>
+		<td>Physical Port</td>
+		<td>equinix.fabric.physical_port.light_rx_lane{laneNumber}.power</td>
+		<td>Light power status is ${color}</td>
+		<td>preview</td>
+		<td><a href='#purple_metric_slo'> <span style='color:purple'>PURPLE_METRIC_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Physical Port</td>
+		<td>equinix.fabric.physical_port.light_tx_lane{laneNumber}.current</td>
+		<td>Physical port transmit bias current is ${operator} ${operand} mA</td>
+		<td>preview</td>
+		<td><a href='#purple_metric_slo'> <span style='color:purple'>PURPLE_METRIC_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Physical Port</td>
+		<td>equinix.fabric.physical_port.light_tx_lane{laneNumber}.power</td>
+		<td>Light power status is ${color}</td>
+		<td>preview</td>
+		<td><a href='#purple_metric_slo'> <span style='color:purple'>PURPLE_METRIC_SLO</span></a></td>
+	</tr>
+	<tr>
 		<td>Port</td>
 		<td>equinix.fabric.port.bandwidth_rx.usage</td>
 		<td>Port inbound bandwidth usage is ${operator} ${operand} bit/s</td>
@@ -4202,7 +5428,7 @@ The following data payloads are the supported events and formats for Equinix Net
 </details>
 
 <details>
-<summary><b>Metrics</b> (227)</summary>
+<summary><b>Metrics</b> (232)</summary>
 
 <table>
 	<tr>
@@ -4804,6 +6030,20 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td>Metro</td>
 		<td>equinix.fabric.metro.ld_{metroCode}.latency</td>
 		<td>London to ${metro} intermetro latency, average in milliseconds</td>
+		<td>released</td>
+		<td><a href='#brown_metric_slo'> <span style='color:brown'>BROWN_METRIC_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metro</td>
+		<td>equinix.fabric.metro.lg_{metroCode}.jitter_avg</td>
+		<td>Lagos to ${metro} intermetro average jitter in microseconds</td>
+		<td>preview</td>
+		<td><a href='#brown_metric_slo'> <span style='color:brown'>BROWN_METRIC_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Metro</td>
+		<td>equinix.fabric.metro.lg_{metroCode}.latency</td>
+		<td>Lagos to ${metro} intermetro latency, average in milliseconds</td>
 		<td>released</td>
 		<td><a href='#brown_metric_slo'> <span style='color:brown'>BROWN_METRIC_SLO</span></a></td>
 	</tr>
@@ -5744,6 +6984,27 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td>Zurich to ${metro} intermetro latency, average in milliseconds</td>
 		<td>released</td>
 		<td><a href='#brown_metric_slo'> <span style='color:brown'>BROWN_METRIC_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Phyiscal Port</td>
+		<td>equinix.fabric.physical_port.light_rx_lane{laneNumber}.power</td>
+		<td>Physical port per-lane received optical power in dBm</td>
+		<td>preview</td>
+		<td><a href='#purple_metric_slo'> <span style='color:purple'>PURPLE_METRIC_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Phyiscal Port</td>
+		<td>equinix.fabric.physical_port.light_tx_lane{laneNumber}.current</td>
+		<td>Physical port per-lane transmit bias current in mA</td>
+		<td>preview</td>
+		<td><a href='#purple_metric_slo'> <span style='color:purple'>PURPLE_METRIC_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Phyiscal Port</td>
+		<td>equinix.fabric.physical_port.light_tx_lane{laneNumber}.power</td>
+		<td>Physical port per-lane transmit optical power in dBm</td>
+		<td>preview</td>
+		<td><a href='#purple_metric_slo'> <span style='color:purple'>PURPLE_METRIC_SLO</span></a></td>
 	</tr>
 	<tr>
 		<td>Port</td>
