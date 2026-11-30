@@ -51,7 +51,6 @@ The following data payloads are the supported events and formats for Equinix Net
 ### Contents
 
 - [Equinix Access Manager](#equinix-access-manager)
-- [Equinix Cross Connect](#equinix-cross-connect)
 - [Equinix Fabric](#equinix-fabric)
 - [Equinix Iam](#equinix-iam)
 - [Equinix Identity](#equinix-identity)
@@ -112,103 +111,9 @@ The following data payloads are the supported events and formats for Equinix Net
 
 
 ---
-### Equinix Cross Connect
-<details>
-<summary><b>Schemas</b> (1)</summary>
-
-<table>
-	<tr>
-		<th>Product</th>
-		<th>DataSchema</th>
-		<th>Data Type</th>
-	</tr>
-	<tr>
-		<td>Cross Connect</td>
-		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/cross_connect/v2/cross_connect/CrossConnectEventData.json'>JSON</a></td>
-		<td><code>equinix.cross_connect.v2.CrossConnectEventData</code></td>
-	</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Events</b> (8)</summary>
-
-<table>
-	<tr>
-		<th>Product</th>
-		<th>Cloud Event Types</th>
-		<th>Description</th>
-		<th>Release Status</th>
-		<th>SLO Category</th>
-	</tr>
-	<tr>
-		<td>Cross Connect</td>
-		<td>equinix.fabric.cross_connect.state.cancelled</td>
-		<td>Cross Connect state changed to cancelled</td>
-		<td>preview</td>
-		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Cross Connect</td>
-		<td>equinix.fabric.cross_connect.state.deprovisioned</td>
-		<td>Cross Connect state changed to deprovisioned</td>
-		<td>preview</td>
-		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Cross Connect</td>
-		<td>equinix.fabric.cross_connect.state.deprovisioning</td>
-		<td>Cross Connect state changed to deprovisioning</td>
-		<td>preview</td>
-		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Cross Connect</td>
-		<td>equinix.fabric.cross_connect.state.failed</td>
-		<td>Cross Connect state changed to failed</td>
-		<td>preview</td>
-		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Cross Connect</td>
-		<td>equinix.fabric.cross_connect.state.pending</td>
-		<td>Cross Connect state changed to pending</td>
-		<td>preview</td>
-		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Cross Connect</td>
-		<td>equinix.fabric.cross_connect.state.pending_action</td>
-		<td>Cross Connect state changed to pending action</td>
-		<td>preview</td>
-		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Cross Connect</td>
-		<td>equinix.fabric.cross_connect.state.provisioned</td>
-		<td>Cross Connect state changed to provisioned</td>
-		<td>preview</td>
-		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Cross Connect</td>
-		<td>equinix.fabric.cross_connect.state.provisioning</td>
-		<td>Cross Connect state changed to provisioning</td>
-		<td>preview</td>
-		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
-	</tr>
-</table>
-
-</details>
-
-
-
-
----
 ### Equinix Fabric
 <details>
-<summary><b>Schemas</b> (54)</summary>
+<summary><b>Schemas</b> (55)</summary>
 
 <table>
 	<tr>
@@ -220,6 +125,11 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td>App Connect</td>
 		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/application_connect/AppConnectMetric.json'>JSON</a></td>
 		<td><code>equinix.fabric.v2.AppConnectMetric</code></td>
+	</tr>
+	<tr>
+		<td>App Connect</td>
+		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/application_connect/AppConnectMetricAlert.json'>JSON</a></td>
+		<td><code>equinix.fabric.v2.AppConnectMetricAlert</code></td>
 	</tr>
 	<tr>
 		<td>App Domain</td>
@@ -299,7 +209,7 @@ The following data payloads are the supported events and formats for Equinix Net
 	<tr>
 		<td>Connection Maintenance</td>
 		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/maintenance_service/ConnectionMaintenanceEventData.json'>JSON</a></td>
-		<td><code>equinix.maintenance_service.v2.ConnectionMaintenanceEvent</code></td>
+		<td><code>equinix.fabric.v2.ConnectionMaintenanceEventData</code></td>
 	</tr>
 	<tr>
 		<td>Connection Route Aggregation</td>
@@ -315,6 +225,11 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td>Connection Routing Protocol</td>
 		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/connection/ConnectionRoutingProtocolEventData.json'>JSON</a></td>
 		<td><code>equinix.fabric.v2.ConnectionRoutingProtocolEventData</code></td>
+	</tr>
+	<tr>
+		<td>Cross Connect</td>
+		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/cross_connect/CrossConnectEventData.json'>JSON</a></td>
+		<td><code>equinix.cross_connect.v2.CrossConnectEventData</code></td>
 	</tr>
 	<tr>
 		<td>Interconnect</td>
@@ -335,11 +250,6 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td>Ip Block</td>
 		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/internet_access/IpBlockEventData.json'>JSON</a></td>
 		<td><code>equinix.fabric.v2.IpBlockEventData</code></td>
-	</tr>
-	<tr>
-		<td>Metric</td>
-		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/AppConnectMetricAlert.json'>JSON</a></td>
-		<td><code>equinix.fabric.v2.AppConnectMetricAlert</code></td>
 	</tr>
 	<tr>
 		<td>Metro</td>
@@ -372,14 +282,14 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td><code>equinix.optical_connect.v2.OpticalConnectEventData</code></td>
 	</tr>
 	<tr>
-		<td>Phyiscal Port</td>
-		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/port/PhysicalPortMetric.json'>JSON</a></td>
-		<td><code>equinix.fabric.v2.PhysicalPortMetric</code></td>
-	</tr>
-	<tr>
 		<td>Physical Port</td>
 		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/port/PhysicalPortEventData.json'>JSON</a></td>
 		<td><code>equinix.fabric.v2.PhysicalPortEventData</code></td>
+	</tr>
+	<tr>
+		<td>Physical Port</td>
+		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/port/PhysicalPortMetric.json'>JSON</a></td>
+		<td><code>equinix.fabric.v2.PhysicalPortMetric</code></td>
 	</tr>
 	<tr>
 		<td>Physical Port</td>
@@ -404,7 +314,7 @@ The following data payloads are the supported events and formats for Equinix Net
 	<tr>
 		<td>Port Maintenance</td>
 		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/maintenance_service/PortMaintenanceEventData.json'>JSON</a></td>
-		<td><code>equinix.maintenance_service.v2.PortMaintenanceEvent</code></td>
+		<td><code>equinix.fabric.v2.PortMaintenanceEventData</code></td>
 	</tr>
 	<tr>
 		<td>Route Aggregation</td>
@@ -491,7 +401,7 @@ The following data payloads are the supported events and formats for Equinix Net
 </details>
 
 <details>
-<summary><b>Events</b> (298)</summary>
+<summary><b>Events</b> (306)</summary>
 
 <table>
 	<tr>
@@ -1454,6 +1364,62 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
 	</tr>
 	<tr>
+		<td>Cross Connect</td>
+		<td>equinix.fabric.cross_connect.state.cancelled</td>
+		<td>Cross Connect state changed to cancelled</td>
+		<td>preview</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Cross Connect</td>
+		<td>equinix.fabric.cross_connect.state.deprovisioned</td>
+		<td>Cross Connect state changed to deprovisioned</td>
+		<td>preview</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Cross Connect</td>
+		<td>equinix.fabric.cross_connect.state.deprovisioning</td>
+		<td>Cross Connect state changed to deprovisioning</td>
+		<td>preview</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Cross Connect</td>
+		<td>equinix.fabric.cross_connect.state.failed</td>
+		<td>Cross Connect state changed to failed</td>
+		<td>preview</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Cross Connect</td>
+		<td>equinix.fabric.cross_connect.state.pending</td>
+		<td>Cross Connect state changed to pending</td>
+		<td>preview</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Cross Connect</td>
+		<td>equinix.fabric.cross_connect.state.pending_action</td>
+		<td>Cross Connect state changed to pending action</td>
+		<td>preview</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Cross Connect</td>
+		<td>equinix.fabric.cross_connect.state.provisioned</td>
+		<td>Cross Connect state changed to provisioned</td>
+		<td>preview</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Cross Connect</td>
+		<td>equinix.fabric.cross_connect.state.provisioning</td>
+		<td>Cross Connect state changed to provisioning</td>
+		<td>preview</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
 		<td>Interconnect</td>
 		<td>equinix.fabric.interconnect.attribute.changed</td>
 		<td>Fabric One named ${interconnect_name} attributes are changed</td>
@@ -1755,7 +1721,7 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
 	</tr>
 	<tr>
-		<td>Phyiscal Port</td>
+		<td>Physical Port</td>
 		<td>equinix.fabric.metric</td>
 		<td>Metrics collected</td>
 		<td>released</td>
@@ -2603,6 +2569,111 @@ The following data payloads are the supported events and formats for Equinix Net
 		<th>SLO Category</th>
 	</tr>
 	<tr>
+		<td>App Connect</td>
+		<td>equinix.fabric.app_link.egress_bytes_rx.count</td>
+		<td>Application Link egress received bytes count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>App Connect</td>
+		<td>equinix.fabric.app_link.egress_bytes_tx.count</td>
+		<td>Application Link egress transmitted bytes count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>App Connect</td>
+		<td>equinix.fabric.app_link.egress_connections_erred.count</td>
+		<td>Application Link egress erred connections count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>App Connect</td>
+		<td>equinix.fabric.app_link.egress_connections_retried.count</td>
+		<td>Application Link egress retried connections count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>App Connect</td>
+		<td>equinix.fabric.app_link.egress_down.count</td>
+		<td>Application Link egress backend down count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>App Connect</td>
+		<td>equinix.fabric.app_link.egress_down.time</td>
+		<td>Application Link egress backend downtime is ${operator} ${operand} seconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>App Connect</td>
+		<td>equinix.fabric.app_link.egress_requests_queued.count</td>
+		<td>Application Link egress queued requests count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>App Connect</td>
+		<td>equinix.fabric.app_link.egress_requests_queued.time</td>
+		<td>Application Link egress average queued request time is ${operator} ${operand} seconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>App Connect</td>
+		<td>equinix.fabric.app_link.egress_requests_redispatched.count</td>
+		<td>Application Link egress redispatched requests count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>App Connect</td>
+		<td>equinix.fabric.app_link.egress_responses.latency</td>
+		<td>Application Link egress average response latency is ${operator} ${operand} seconds</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>App Connect</td>
+		<td>equinix.fabric.app_link.egress_responses_erred.count</td>
+		<td>Application Link egress erred responses count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>App Connect</td>
+		<td>equinix.fabric.app_link.ingress_bytes_rx.count</td>
+		<td>Application Link ingress received bytes count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>App Connect</td>
+		<td>equinix.fabric.app_link.ingress_bytes_tx.count</td>
+		<td>Application Link ingress transmitted bytes count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>App Connect</td>
+		<td>equinix.fabric.app_link.ingress_requests_erred.count</td>
+		<td>Application Link ingress erred requests count is ${operator} ${operand}</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>App Connect</td>
+		<td>equinix.fabric.app_link.ingress_sessions.rate</td>
+		<td>Application Link ingress sessions rate is ${operator} ${operand} sessions/sec</td>
+		<td>preview</td>
+		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
+	</tr>
+	<tr>
 		<td>Connection</td>
 		<td>equinix.fabric.connection.bandwidth_rx.usage</td>
 		<td>Connection inbound bandwidth usage is ${operator} ${operand} bit/s</td>
@@ -2670,111 +2741,6 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td>equinix.fabric.connection.packets_dropped_tx_zside_rateexceeded.count</td>
 		<td>Connection Z side outbound dropped packets count is ${operator} ${operand}</td>
 		<td>released</td>
-		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Metric</td>
-		<td>equinix.fabric.app_link.egress_bytes_rx.count</td>
-		<td>Application Link egress received bytes count is ${operator} ${operand}</td>
-		<td>preview</td>
-		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Metric</td>
-		<td>equinix.fabric.app_link.egress_bytes_tx.count</td>
-		<td>Application Link egress transmitted bytes count is ${operator} ${operand}</td>
-		<td>preview</td>
-		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Metric</td>
-		<td>equinix.fabric.app_link.egress_connections_erred.count</td>
-		<td>Application Link egress erred connections count is ${operator} ${operand}</td>
-		<td>preview</td>
-		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Metric</td>
-		<td>equinix.fabric.app_link.egress_connections_retried.count</td>
-		<td>Application Link egress retried connections count is ${operator} ${operand}</td>
-		<td>preview</td>
-		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Metric</td>
-		<td>equinix.fabric.app_link.egress_down.count</td>
-		<td>Application Link egress backend down count is ${operator} ${operand}</td>
-		<td>preview</td>
-		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Metric</td>
-		<td>equinix.fabric.app_link.egress_down.time</td>
-		<td>Application Link egress backend downtime is ${operator} ${operand} seconds</td>
-		<td>preview</td>
-		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Metric</td>
-		<td>equinix.fabric.app_link.egress_requests_queued.count</td>
-		<td>Application Link egress queued requests count is ${operator} ${operand}</td>
-		<td>preview</td>
-		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Metric</td>
-		<td>equinix.fabric.app_link.egress_requests_queued.time</td>
-		<td>Application Link egress average queued request time is ${operator} ${operand} seconds</td>
-		<td>preview</td>
-		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Metric</td>
-		<td>equinix.fabric.app_link.egress_requests_redispatched.count</td>
-		<td>Application Link egress redispatched requests count is ${operator} ${operand}</td>
-		<td>preview</td>
-		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Metric</td>
-		<td>equinix.fabric.app_link.egress_responses.latency</td>
-		<td>Application Link egress average response latency is ${operator} ${operand} seconds</td>
-		<td>preview</td>
-		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Metric</td>
-		<td>equinix.fabric.app_link.egress_responses_erred.count</td>
-		<td>Application Link egress erred responses count is ${operator} ${operand}</td>
-		<td>preview</td>
-		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Metric</td>
-		<td>equinix.fabric.app_link.ingress_bytes_rx.count</td>
-		<td>Application Link ingress received bytes count is ${operator} ${operand}</td>
-		<td>preview</td>
-		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Metric</td>
-		<td>equinix.fabric.app_link.ingress_bytes_tx.count</td>
-		<td>Application Link ingress transmitted bytes count is ${operator} ${operand}</td>
-		<td>preview</td>
-		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Metric</td>
-		<td>equinix.fabric.app_link.ingress_requests_erred.count</td>
-		<td>Application Link ingress erred requests count is ${operator} ${operand}</td>
-		<td>preview</td>
-		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
-	</tr>
-	<tr>
-		<td>Metric</td>
-		<td>equinix.fabric.app_link.ingress_sessions.rate</td>
-		<td>Application Link ingress sessions rate is ${operator} ${operand} sessions/sec</td>
-		<td>preview</td>
 		<td><a href='#blue_alert_slo'> <span style='color:blue'>BLUE_ALERT_SLO</span></a></td>
 	</tr>
 	<tr>
@@ -5817,21 +5783,21 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td><a href='#brown_metric_slo'> <span style='color:brown'>BROWN_METRIC_SLO</span></a></td>
 	</tr>
 	<tr>
-		<td>Phyiscal Port</td>
+		<td>Physical Port</td>
 		<td>equinix.fabric.physical_port.light_rx_lane{laneNumber}.power</td>
 		<td>Physical port per-lane received optical power in dBm</td>
 		<td>preview</td>
 		<td><a href='#purple_metric_slo'> <span style='color:purple'>PURPLE_METRIC_SLO</span></a></td>
 	</tr>
 	<tr>
-		<td>Phyiscal Port</td>
+		<td>Physical Port</td>
 		<td>equinix.fabric.physical_port.light_tx_lane{laneNumber}.current</td>
 		<td>Physical port per-lane transmit bias current in mA</td>
 		<td>preview</td>
 		<td><a href='#purple_metric_slo'> <span style='color:purple'>PURPLE_METRIC_SLO</span></a></td>
 	</tr>
 	<tr>
-		<td>Phyiscal Port</td>
+		<td>Physical Port</td>
 		<td>equinix.fabric.physical_port.light_tx_lane{laneNumber}.power</td>
 		<td>Physical port per-lane transmit optical power in dBm</td>
 		<td>preview</td>
