@@ -401,7 +401,7 @@ The following data payloads are the supported events and formats for Equinix Net
 </details>
 
 <details>
-<summary><b>Events</b> (306)</summary>
+<summary><b>Events</b> (307)</summary>
 
 <table>
 	<tr>
@@ -1012,6 +1012,13 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td>Connection named ${connection_name} state changed to reprovisioning</td>
 		<td>released</td>
 		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Connection</td>
+		<td>equinix.fabric.connection.status.degraded</td>
+		<td>Connection '${connection_name}' status changed to DEGRADED</td>
+		<td>preview</td>
+		<td><a href='#purple_event_slo'> <span style='color:purple'>PURPLE_EVENT_SLO</span></a></td>
 	</tr>
 	<tr>
 		<td>Connection</td>

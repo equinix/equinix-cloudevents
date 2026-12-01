@@ -1238,6 +1238,11 @@
                 "releaseStatus": "released"
             },
             {
+                "name": "equinix.fabric.connection.status.degraded",
+                "description": "Connection '${connection_name}' status changed to DEGRADED",
+                "releaseStatus": "preview"
+            },
+            {
                 "name": "equinix.fabric.connection_configuration.locked",
                 "description": "Connection named ${connection_name} configuration has been locked",
                 "releaseStatus": "preview"

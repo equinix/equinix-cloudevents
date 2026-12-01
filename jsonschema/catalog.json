@@ -969,6 +969,12 @@
                     "releaseStatus": "released"
                 },
                 {
+                    "name": "equinix.fabric.connection.status.degraded",
+                    "description": "Connection '${connection_name}' status changed to DEGRADED",
+                    "sloCategoryCode": "PURPLE_EVENT_SLO",
+                    "releaseStatus": "preview"
+                },
+                {
                     "name": "equinix.fabric.connection.status.down",
                     "description": "Connection '${connection_name}' status changed to DOWN",
                     "sloCategoryCode": "PURPLE_EVENT_SLO",
