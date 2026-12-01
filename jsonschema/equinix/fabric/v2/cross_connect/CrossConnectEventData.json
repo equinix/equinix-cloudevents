@@ -1,5 +1,5 @@
 {
-    "$id": "https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/cross_connect/v2/cross_connect/CrossConnectEventData.json",
+    "$id": "https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/cross_connect/CrossConnectEventData.json",
     "name": "CrossConnectEventData",
     "examples": [],
     "package": "equinix.cross_connect.v2",

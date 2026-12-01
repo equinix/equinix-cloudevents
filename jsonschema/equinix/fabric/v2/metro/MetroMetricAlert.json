@@ -530,6 +530,18 @@
             "releaseStatus": "released"
         },
         {
+            "name": "equinix.fabric.metro.lg_{metroCode}.jitter_avg",
+            "description": "Average metro jitter from Lagos to ${metro} is ${operator} ${operand} microseconds",
+            "sloCategoryCode": "BLUE_ALERT_SLO",
+            "releaseStatus": "preview"
+        },
+        {
+            "name": "equinix.fabric.metro.lg_{metroCode}.latency",
+            "description": "Metro latency from Lagos to ${metro} is ${operator} ${operand} milliseconds",
+            "sloCategoryCode": "BLUE_ALERT_SLO",
+            "releaseStatus": "released"
+        },
+        {
             "name": "equinix.fabric.metro.lm_{metroCode}.jitter_avg",
             "description": "Average metro jitter from Lima to ${metro} is ${operator} ${operand} microseconds",
             "sloCategoryCode": "BLUE_ALERT_SLO",

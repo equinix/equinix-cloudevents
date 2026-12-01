@@ -1238,6 +1238,11 @@
                 "releaseStatus": "released"
             },
             {
+                "name": "equinix.fabric.connection.status.degraded",
+                "description": "Connection '${connection_name}' status changed to DEGRADED",
+                "releaseStatus": "preview"
+            },
+            {
                 "name": "equinix.fabric.connection_configuration.locked",
                 "description": "Connection named ${connection_name} configuration has been locked",
                 "releaseStatus": "preview"
@@ -1682,6 +1687,11 @@
             {
                 "name": "equinix.fabric.metro.ld_{metroCode}.latency",
                 "description": "London to ${metro} intermetro latency, average in milliseconds",
+                "releaseStatus": "released"
+            },
+            {
+                "name": "equinix.fabric.metro.lg_{metroCode}.latency",
+                "description": "Lagos to ${metro} intermetro latency, average in milliseconds",
                 "releaseStatus": "released"
             },
             {
@@ -2130,6 +2140,11 @@
                 "releaseStatus": "preview"
             },
             {
+                "name": "equinix.fabric.metro.lg_{metroCode}.jitter_avg",
+                "description": "Lagos to ${metro} intermetro average jitter in microseconds",
+                "releaseStatus": "preview"
+            },
+            {
                 "name": "equinix.fabric.metro.lm_{metroCode}.jitter_avg",
                 "description": "Lima to ${metro} intermetro average jitter in microseconds",
                 "releaseStatus": "preview"
@@ -2307,6 +2322,21 @@
             {
                 "name": "equinix.fabric.metro.zh_{metroCode}.jitter_avg",
                 "description": "Zurich to ${metro} intermetro average jitter in microseconds",
+                "releaseStatus": "preview"
+            },
+            {
+                "name": "equinix.fabric.physical_port.light_rx_lane{laneNumber}.power",
+                "description": "Physical port per-lane received optical power in dBm",
+                "releaseStatus": "preview"
+            },
+            {
+                "name": "equinix.fabric.physical_port.light_tx_lane{laneNumber}.current",
+                "description": "Physical port per-lane transmit bias current in mA",
+                "releaseStatus": "preview"
+            },
+            {
+                "name": "equinix.fabric.physical_port.light_tx_lane{laneNumber}.power",
+                "description": "Physical port per-lane transmit optical power in dBm",
                 "releaseStatus": "preview"
             },
             {
@@ -2509,6 +2539,11 @@
             {
                 "name": "equinix.fabric.metro.ld_{metroCode}.latency",
                 "description": "Metro latency from London to ${metro} is ${operator} ${operand} milliseconds",
+                "releaseStatus": "released"
+            },
+            {
+                "name": "equinix.fabric.metro.lg_{metroCode}.latency",
+                "description": "Metro latency from Lagos to ${metro} is ${operator} ${operand} milliseconds",
                 "releaseStatus": "released"
             },
             {
@@ -2967,6 +3002,11 @@
                 "releaseStatus": "preview"
             },
             {
+                "name": "equinix.fabric.metro.lg_{metroCode}.jitter_avg",
+                "description": "Average metro jitter from Lagos to ${metro} is ${operator} ${operand} microseconds",
+                "releaseStatus": "preview"
+            },
+            {
                 "name": "equinix.fabric.metro.lm_{metroCode}.jitter_avg",
                 "description": "Average metro jitter from Lima to ${metro} is ${operator} ${operand} microseconds",
                 "releaseStatus": "preview"
@@ -3144,6 +3184,21 @@
             {
                 "name": "equinix.fabric.metro.zh_{metroCode}.jitter_avg",
                 "description": "Average metro jitter from Zurich to ${metro} is ${operator} ${operand} microseconds",
+                "releaseStatus": "preview"
+            },
+            {
+                "name": "equinix.fabric.physical_port.light_rx_lane{laneNumber}.power",
+                "description": "Light power status is ${color}",
+                "releaseStatus": "preview"
+            },
+            {
+                "name": "equinix.fabric.physical_port.light_tx_lane{laneNumber}.current",
+                "description": "Physical port transmit bias current is ${operator} ${operand} mA",
+                "releaseStatus": "preview"
+            },
+            {
+                "name": "equinix.fabric.physical_port.light_tx_lane{laneNumber}.power",
+                "description": "Light power status is ${color}",
                 "releaseStatus": "preview"
             },
             {
