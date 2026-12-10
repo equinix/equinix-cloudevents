@@ -62,7 +62,7 @@ def retrieve_supported_events():
         for section, entries in sections.items():
             sections[section] = sorted(
                 {entry["name"]: entry for entry in entries}.values(),
-                key=lambda x: (x["releaseStatus"] != "released", x["name"])
+                key=lambda x: (sc.RELEASE_STATUS_ORDER.get(x["releaseStatus"], len(sc.RELEASE_STATUS_ORDER)), x["name"])
             )
 
     dataLoaderStructure = dict(sorted(dataLoaderStructure.items()))
