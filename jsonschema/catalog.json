@@ -1611,6 +1611,65 @@
             "alertNames": []
         },
         {
+            "url": "https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/loa/LoaEventData.json",
+            "domain": "Equinix Letter of Authorization (LOA) EventData",
+            "name": "LoaEventData",
+            "description": "The data within all LoaEventData events.",
+            "datatype": "equinix.loa.v2.LoaEventData",
+            "cloudeventTypes": [
+                {
+                    "name": "equinix.fabric.loa.state.active",
+                    "description": "Letter of Authorization (LOA) state changed to active",
+                    "sloCategoryCode": "BLUE_EVENT_SLO",
+                    "releaseStatus": "preview"
+                },
+                {
+                    "name": "equinix.fabric.loa.state.cancelled",
+                    "description": "Letter of Authorization (LOA) state changed to cancelled",
+                    "sloCategoryCode": "BLUE_EVENT_SLO",
+                    "releaseStatus": "preview"
+                },
+                {
+                    "name": "equinix.fabric.loa.state.expired",
+                    "description": "Letter of Authorization (LOA) state changed to expired",
+                    "sloCategoryCode": "BLUE_EVENT_SLO",
+                    "releaseStatus": "preview"
+                },
+                {
+                    "name": "equinix.fabric.loa.state.failed",
+                    "description": "Letter of Authorization (LOA) state changed to failed",
+                    "sloCategoryCode": "BLUE_EVENT_SLO",
+                    "releaseStatus": "preview"
+                },
+                {
+                    "name": "equinix.fabric.loa.state.inactive",
+                    "description": "Letter of Authorization (LOA) state changed to inactive",
+                    "sloCategoryCode": "BLUE_EVENT_SLO",
+                    "releaseStatus": "preview"
+                },
+                {
+                    "name": "equinix.fabric.loa.state.pending",
+                    "description": "Letter of Authorization (LOA) state changed to pending",
+                    "sloCategoryCode": "BLUE_EVENT_SLO",
+                    "releaseStatus": "preview"
+                },
+                {
+                    "name": "equinix.fabric.loa.state.pending_acceptance",
+                    "description": "Letter of Authorization (LOA) state changed to pending acceptance",
+                    "sloCategoryCode": "BLUE_EVENT_SLO",
+                    "releaseStatus": "preview"
+                },
+                {
+                    "name": "equinix.fabric.loa.state.pending_authorization",
+                    "description": "Letter of Authorization (LOA) state changed to pending authorization",
+                    "sloCategoryCode": "BLUE_EVENT_SLO",
+                    "releaseStatus": "preview"
+                }
+            ],
+            "metricNames": [],
+            "alertNames": []
+        },
+        {
             "url": "https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/maintenance_service/ConnectionMaintenanceEventData.json",
             "domain": "Equinix Fabric Connection Maintenance EventData",
             "name": "ConnectionMaintenanceEventData",

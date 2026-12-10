@@ -1378,6 +1378,46 @@
                 "releaseStatus": "preview"
             },
             {
+                "name": "equinix.fabric.loa.state.active",
+                "description": "Letter of Authorization (LOA) state changed to active",
+                "releaseStatus": "preview"
+            },
+            {
+                "name": "equinix.fabric.loa.state.cancelled",
+                "description": "Letter of Authorization (LOA) state changed to cancelled",
+                "releaseStatus": "preview"
+            },
+            {
+                "name": "equinix.fabric.loa.state.expired",
+                "description": "Letter of Authorization (LOA) state changed to expired",
+                "releaseStatus": "preview"
+            },
+            {
+                "name": "equinix.fabric.loa.state.failed",
+                "description": "Letter of Authorization (LOA) state changed to failed",
+                "releaseStatus": "preview"
+            },
+            {
+                "name": "equinix.fabric.loa.state.inactive",
+                "description": "Letter of Authorization (LOA) state changed to inactive",
+                "releaseStatus": "preview"
+            },
+            {
+                "name": "equinix.fabric.loa.state.pending",
+                "description": "Letter of Authorization (LOA) state changed to pending",
+                "releaseStatus": "preview"
+            },
+            {
+                "name": "equinix.fabric.loa.state.pending_acceptance",
+                "description": "Letter of Authorization (LOA) state changed to pending acceptance",
+                "releaseStatus": "preview"
+            },
+            {
+                "name": "equinix.fabric.loa.state.pending_authorization",
+                "description": "Letter of Authorization (LOA) state changed to pending authorization",
+                "releaseStatus": "preview"
+            },
+            {
                 "name": "equinix.fabric.optical_connect.state.deprovisioned",
                 "description": "Optical Connect is deprovisioned",
                 "releaseStatus": "preview"
