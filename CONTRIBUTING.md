@@ -25,6 +25,10 @@ manages which environment the data schema is ready to support by managing the `c
 * `sloCategoryCode` - This attribute signifies the SLO category code associated with the event, metric or alert
 * `releaseStatus` - Set as `released` under `cloudeventTypes`,`metricNames` and `alertNames` if the name listed is fully
   tested and ready to be sent in production
+* `releaseStatus` - Set as `beta` under `cloudeventTypes`, `metricNames` and `alertNames` if the name listed is ready to
+  be sent in production but is still new, so its behavior, data or description may change. `beta` is gated exactly like
+  `released`: it is enabled in every environment, including production. The only difference is how it is presented to
+  customers
 * `releaseStatus` - Set as `preview` under `cloudeventTypes`, `metricNames` and `alertNames` if the name listed is under
 preview; meaning that the name is in development and should only be exposed to DEV enviornment
 
@@ -109,12 +113,15 @@ start.
  in the event, metric, or alert that is supported by this data schema
 * "cloudeventTypes" - List of object with attribute `releaseStatus` that mark which environment the data schema is ready
  to suppport the given event type in. Mark `releaseStatus` as `released` if it is fully tested and ready for production.
+ Mark `releaseStatus` as `beta` if it is ready for production but is still new and may change.
  Mark `releaseStatus` as `preview` if it is under development and should only be available in DEV enviornment.
 * "metricNames" - List of object with attributes `releaseStatus` that mark which environment the data schema is ready to
  suppport the given event type in. Mark `releaseStatus` as `released` if it is fully tested and ready for production.
+ Mark `releaseStatus` as `beta` if it is ready for production but is still new and may change.
  Mark `releaseStatus` as `preview` if it is under development and should only be available in DEV enviornment.
 * "alertNames" - List of object with attributes `releaseStatus` that mark which environment the data schema is ready to
  suppport the given event type in. Mark `releaseStatus` as `released` if it is fully tested and ready for production.
+ Mark `releaseStatus` as `beta` if it is ready for production but is still new and may change.
  Mark `releaseStatus` as `preview` if it is under development and should only be available in DEV enviornment.
 
 ## Process for Upgrading Event/Metric/Alert from Development to Production
@@ -125,6 +132,11 @@ identifies *in development* items and is the starting point for new events/metri
 Once an event/metric/alert has been thoroughly tested in lower environments you will mark `releaseStatus` as `released`.
 This indicates that your item is ready to be consumed in production and the production Equinix Event Manager will pass
 these items through to the consumers.
+
+If an event/metric/alert is ready to be consumed in production but is still new and its behavior, data or description
+may change, mark `releaseStatus` as `beta` instead of `released`. The Equinix Event Manager treats `beta` exactly like
+`released` and passes these items through to consumers in every environment, including production. The `beta` label
+tells customers the item is still maturing. Once the item is stable, move it from `beta` to `released`.
 
 It is imperative that you understand the responsibility involved for managing your team's domain with regards to the
 `releaseStatus` attribute in your data schema files. The [CODEOWNERS](#codeowners) section describes how responsibility

@@ -1,7 +1,11 @@
 import re
 
 RELEASED = "released"
+BETA = "beta"
 PREVIEW = "preview"
+
+# order in which release statuses are listed in generated files
+RELEASE_STATUS_ORDER = {RELEASED: 0, BETA: 1, PREVIEW: 2}
 
 # Schemas live in versioned directories (v1, v2, ...). Anything else under
 # jsonschema/ (catalog.json, sloCategories.json, examples, ...) is not a schema.
