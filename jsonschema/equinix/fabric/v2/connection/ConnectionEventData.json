@@ -332,13 +332,13 @@
             "releaseStatus": "preview"
         },
         {
-            "name": "equinix.fabric.connection_configuration.locked",
+            "name": "equinix.fabric.connection_configuration.status.locked",
             "description": "Connection named ${connection_name} configuration has been locked",
             "sloCategoryCode": "BLUE_EVENT_SLO",
             "releaseStatus": "released"
         },
         {
-            "name": "equinix.fabric.connection_configuration.unlocked",
+            "name": "equinix.fabric.connection_configuration.status.unlocked",
             "description": "Connection named ${connection_name} configuration has been unlocked",
             "sloCategoryCode": "BLUE_EVENT_SLO",
             "releaseStatus": "released"
