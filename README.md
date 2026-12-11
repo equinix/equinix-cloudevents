@@ -113,7 +113,7 @@ The following data payloads are the supported events and formats for Equinix Net
 ---
 ### Equinix Fabric
 <details>
-<summary><b>Schemas</b> (55)</summary>
+<summary><b>Schemas</b> (56)</summary>
 
 <table>
 	<tr>
@@ -250,6 +250,11 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td>Ip Block</td>
 		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/internet_access/IpBlockEventData.json'>JSON</a></td>
 		<td><code>equinix.fabric.v2.IpBlockEventData</code></td>
+	</tr>
+	<tr>
+		<td>Loa</td>
+		<td><a href='https://equinix.github.io/equinix-cloudevents/jsonschema/equinix/fabric/v2/loa/LoaEventData.json'>JSON</a></td>
+		<td><code>equinix.loa.v2.LoaEventData</code></td>
 	</tr>
 	<tr>
 		<td>Metro</td>
@@ -401,7 +406,7 @@ The following data payloads are the supported events and formats for Equinix Net
 </details>
 
 <details>
-<summary><b>Events</b> (307)</summary>
+<summary><b>Events</b> (315)</summary>
 
 <table>
 	<tr>
@@ -1634,6 +1639,62 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td>equinix.fabric.ip_block.state.provisioning</td>
 		<td>Ip Block provisioning started</td>
 		<td>released</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Loa</td>
+		<td>equinix.fabric.loa.state.active</td>
+		<td>Letter of Authorization (LOA) state changed to active</td>
+		<td>preview</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Loa</td>
+		<td>equinix.fabric.loa.state.cancelled</td>
+		<td>Letter of Authorization (LOA) state changed to cancelled</td>
+		<td>preview</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Loa</td>
+		<td>equinix.fabric.loa.state.expired</td>
+		<td>Letter of Authorization (LOA) state changed to expired</td>
+		<td>preview</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Loa</td>
+		<td>equinix.fabric.loa.state.failed</td>
+		<td>Letter of Authorization (LOA) state changed to failed</td>
+		<td>preview</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Loa</td>
+		<td>equinix.fabric.loa.state.inactive</td>
+		<td>Letter of Authorization (LOA) state changed to inactive</td>
+		<td>preview</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Loa</td>
+		<td>equinix.fabric.loa.state.pending</td>
+		<td>Letter of Authorization (LOA) state changed to pending</td>
+		<td>preview</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Loa</td>
+		<td>equinix.fabric.loa.state.pending_acceptance</td>
+		<td>Letter of Authorization (LOA) state changed to pending acceptance</td>
+		<td>preview</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Loa</td>
+		<td>equinix.fabric.loa.state.pending_authorization</td>
+		<td>Letter of Authorization (LOA) state changed to pending authorization</td>
+		<td>preview</td>
 		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
 	</tr>
 	<tr>
