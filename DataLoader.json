@@ -563,12 +563,12 @@
                 "releaseStatus": "released"
             },
             {
-                "name": "equinix.fabric.connection_configuration.locked",
+                "name": "equinix.fabric.connection_configuration.status.locked",
                 "description": "Connection named ${connection_name} configuration has been locked",
                 "releaseStatus": "released"
             },
             {
-                "name": "equinix.fabric.connection_configuration.unlocked",
+                "name": "equinix.fabric.connection_configuration.status.unlocked",
                 "description": "Connection named ${connection_name} configuration has been unlocked",
                 "releaseStatus": "released"
             },
@@ -873,12 +873,12 @@
                 "releaseStatus": "released"
             },
             {
-                "name": "equinix.fabric.port_configuration.locked",
+                "name": "equinix.fabric.port_configuration.status.locked",
                 "description": "Port named ${port_name} configuration has been locked",
                 "releaseStatus": "released"
             },
             {
-                "name": "equinix.fabric.port_configuration.unlocked",
+                "name": "equinix.fabric.port_configuration.status.unlocked",
                 "description": "Port named ${port_name} configuration has been unlocked",
                 "releaseStatus": "released"
             },
