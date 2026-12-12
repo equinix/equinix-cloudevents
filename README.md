@@ -1036,16 +1036,16 @@ The following data payloads are the supported events and formats for Equinix Net
 	</tr>
 	<tr>
 		<td>Connection</td>
-		<td>equinix.fabric.connection_configuration.locked</td>
+		<td>equinix.fabric.connection_configuration.status.locked</td>
 		<td>Connection named ${connection_name} configuration has been locked</td>
-		<td>preview</td>
+		<td>released</td>
 		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
 	</tr>
 	<tr>
 		<td>Connection</td>
-		<td>equinix.fabric.connection_configuration.unlocked</td>
+		<td>equinix.fabric.connection_configuration.status.unlocked</td>
 		<td>Connection named ${connection_name} configuration has been unlocked</td>
-		<td>preview</td>
+		<td>released</td>
 		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
 	</tr>
 	<tr>
@@ -1869,16 +1869,16 @@ The following data payloads are the supported events and formats for Equinix Net
 	</tr>
 	<tr>
 		<td>Port</td>
-		<td>equinix.fabric.port_configuration.locked</td>
+		<td>equinix.fabric.port_configuration.status.locked</td>
 		<td>Port named ${port_name} configuration has been locked</td>
-		<td>preview</td>
+		<td>released</td>
 		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
 	</tr>
 	<tr>
 		<td>Port</td>
-		<td>equinix.fabric.port_configuration.unlocked</td>
+		<td>equinix.fabric.port_configuration.status.unlocked</td>
 		<td>Port named ${port_name} configuration has been unlocked</td>
-		<td>preview</td>
+		<td>released</td>
 		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
 	</tr>
 	<tr>

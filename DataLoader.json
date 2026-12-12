@@ -563,6 +563,16 @@
                 "releaseStatus": "released"
             },
             {
+                "name": "equinix.fabric.connection_configuration.status.locked",
+                "description": "Connection named ${connection_name} configuration has been locked",
+                "releaseStatus": "released"
+            },
+            {
+                "name": "equinix.fabric.connection_configuration.status.unlocked",
+                "description": "Connection named ${connection_name} configuration has been unlocked",
+                "releaseStatus": "released"
+            },
+            {
                 "name": "equinix.fabric.connection_maintenance.state.cancelled",
                 "description": "Connection maintenance is cancelled",
                 "releaseStatus": "released"
@@ -860,6 +870,16 @@
             {
                 "name": "equinix.fabric.port.status.up",
                 "description": "Virtual port '${port_name}' status changed to UP",
+                "releaseStatus": "released"
+            },
+            {
+                "name": "equinix.fabric.port_configuration.status.locked",
+                "description": "Port named ${port_name} configuration has been locked",
+                "releaseStatus": "released"
+            },
+            {
+                "name": "equinix.fabric.port_configuration.status.unlocked",
+                "description": "Port named ${port_name} configuration has been unlocked",
                 "releaseStatus": "released"
             },
             {
@@ -1243,16 +1263,6 @@
                 "releaseStatus": "preview"
             },
             {
-                "name": "equinix.fabric.connection_configuration.locked",
-                "description": "Connection named ${connection_name} configuration has been locked",
-                "releaseStatus": "preview"
-            },
-            {
-                "name": "equinix.fabric.connection_configuration.unlocked",
-                "description": "Connection named ${connection_name} configuration has been unlocked",
-                "releaseStatus": "preview"
-            },
-            {
                 "name": "equinix.fabric.cross_connect.state.cancelled",
                 "description": "Cross Connect state changed to cancelled",
                 "releaseStatus": "preview"
@@ -1405,16 +1415,6 @@
             {
                 "name": "equinix.fabric.optical_connect.state.reprovisioning",
                 "description": "Optical Connect is reprovisioning",
-                "releaseStatus": "preview"
-            },
-            {
-                "name": "equinix.fabric.port_configuration.locked",
-                "description": "Port named ${port_name} configuration has been locked",
-                "releaseStatus": "preview"
-            },
-            {
-                "name": "equinix.fabric.port_configuration.unlocked",
-                "description": "Port named ${port_name} configuration has been unlocked",
                 "releaseStatus": "preview"
             },
             {
