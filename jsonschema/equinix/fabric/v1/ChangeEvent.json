@@ -1231,6 +1231,12 @@
             "releaseStatus": "preview"
         },
         {
+            "name": "equinix.fabric.service_profile_connection.state.provisioning",
+            "description": "Service Profile Connection ${connection_name} state changed to provisioning",
+            "sloCategoryCode": "BLUE_EVENT_SLO",
+            "releaseStatus": "released"
+        },
+        {
             "name": "equinix.fabric.service_profile_connection.state.provisioned",
             "description": "Service Profile Connection ${connection_name} state changed to provisioned",
             "sloCategoryCode": "BLUE_EVENT_SLO",
@@ -1241,6 +1247,12 @@
             "description": "Service Profile Connection ${connection_name} state changed to deprovisioned",
             "sloCategoryCode": "BLUE_EVENT_SLO",
             "releaseStatus": "preview"
+        },
+        {
+            "name": "equinix.fabric.service_profile_connection.state.deprovisioning",
+            "description": "Service Profile Connection ${connection_name} state changed to deprovisioning",
+            "sloCategoryCode": "BLUE_EVENT_SLO",
+            "releaseStatus": "released"
         },
         {
             "name": "equinix.fabric.service_profile_connection.state.deprovisioned",

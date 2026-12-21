@@ -1138,6 +1138,11 @@
                 "releaseStatus": "released"
             },
             {
+                "name": "equinix.fabric.service_profile_connection.state.deprovisioning",
+                "description": "Service Profile Connection ${connection_name} state changed to deprovisioning",
+                "releaseStatus": "released"
+            },
+            {
                 "name": "equinix.fabric.service_profile_connection.state.failed",
                 "description": "Service Profile Connection ${connection_name} state changed to failed",
                 "releaseStatus": "released"
@@ -1150,6 +1155,11 @@
             {
                 "name": "equinix.fabric.service_profile_connection.state.provisioned",
                 "description": "Service Profile Connection ${connection_name} state changed to provisioned",
+                "releaseStatus": "released"
+            },
+            {
+                "name": "equinix.fabric.service_profile_connection.state.provisioning",
+                "description": "Service Profile Connection ${connection_name} state changed to provisioning",
                 "releaseStatus": "released"
             },
             {
