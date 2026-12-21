@@ -406,7 +406,7 @@ The following data payloads are the supported events and formats for Equinix Net
 </details>
 
 <details>
-<summary><b>Events</b> (315)</summary>
+<summary><b>Events</b> (317)</summary>
 
 <table>
 	<tr>
@@ -2357,6 +2357,13 @@ The following data payloads are the supported events and formats for Equinix Net
 	</tr>
 	<tr>
 		<td>Service Profile Connection</td>
+		<td>equinix.fabric.service_profile_connection.state.deprovisioning</td>
+		<td>Service Profile Connection ${connection_name} state changed to deprovisioning</td>
+		<td>released</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Service Profile Connection</td>
 		<td>equinix.fabric.service_profile_connection.state.failed</td>
 		<td>Service Profile Connection ${connection_name} state changed to failed</td>
 		<td>released</td>
@@ -2373,6 +2380,13 @@ The following data payloads are the supported events and formats for Equinix Net
 		<td>Service Profile Connection</td>
 		<td>equinix.fabric.service_profile_connection.state.provisioned</td>
 		<td>Service Profile Connection ${connection_name} state changed to provisioned</td>
+		<td>released</td>
+		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
+	</tr>
+	<tr>
+		<td>Service Profile Connection</td>
+		<td>equinix.fabric.service_profile_connection.state.provisioning</td>
+		<td>Service Profile Connection ${connection_name} state changed to provisioning</td>
 		<td>released</td>
 		<td><a href='#blue_event_slo'> <span style='color:blue'>BLUE_EVENT_SLO</span></a></td>
 	</tr>
